@@ -1,0 +1,17 @@
+@keyframes scrollMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: scrollMarquee 40s linear infinite;
+}
+
+.scroll-track {
+  display: flex;
+  white-space: nowrap;
+}
